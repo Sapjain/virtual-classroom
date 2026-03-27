@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NeuralClass — AI-Powered Virtual Classroom Platform</title>
+    <meta name="description"
+        content="NeuralClass is a next-generation AI-powered virtual classroom. Smart courses, AI quizzes, real-time analytics and more." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ══════════ NAVBAR ══════════ -->
+    <header class="navbar" id="navbar" role="banner">
+        <div class="container nav-inner">
+            <a href="#hero" class="logo" aria-label="NeuralClass home">
+                <svg class="logo-hex" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true">
+                    <polygon points="20,2 37,11 37,29 20,38 3,29 3,11" fill="url(#hexGrad)" opacity="0.9" />
+                    <defs>
+                        <linearGradient id="hexGrad" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#8b5cf6" />
+                            <stop offset="100%" stop-color="#6366f1" />
+                        </linearGradient>
+                    </defs>
+                    <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" fill="white" font-size="16"
+                        font-weight="bold" font-family="Outfit">N</text>
+                </svg>
+                <span class="logo-text">Neural<strong>Class</strong></span>
+            </a>
+            <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+                <a href="#features">Features</a>
+                <a href="#for-you">For You</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#about">About</a>
+            </nav>
+            <div class="nav-actions" id="nav-actions">
+                <a href="#" class="btn btn-ghost" id="login-btn">Log In</a>
+                <a href="#" class="btn btn-primary" id="signup-btn">Get Started</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false"
+                aria-controls="mobile-menu">
+                <span class="bar bar-1"></span>
+                <span class="bar bar-2"></span>
+                <span class="bar bar-3"></span>
+            </button>
+        </div>
+        <!-- Mobile menu -->
+        <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+            <nav aria-label="Mobile navigation">
+                <a href="#features" class="mobile-link">Features</a>
+                <a href="#for-you" class="mobile-link">For You</a>
+                <a href="#pricing" class="mobile-link">Pricing</a>
+                <a href="#about" class="mobile-link">About</a>
+            </nav>
+            <div class="mobile-actions">
+                <a href="#" class="btn btn-outline btn-full">Log In</a>
+                <a href="#" class="btn btn-primary btn-full">Get Started</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ══════════ HERO ══════════ -->
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+        <div class="hero-bg" aria-hidden="true">
+            <div class="grid-lines"></div>
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+        </div>
+        <div class="container hero-layout">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot" aria-hidden="true"></span>
+                    AI-Powered Learning &nbsp;·&nbsp; Class of 2025
+                </div>
+                <h1 class="hero-title" id="hero-heading">
+                    The Future of<br />
+                    <span class="gradient-text">Academic Learning</span><br />
+                    Is Here
+                </h1>
+                <p class="hero-sub">
+                    An intelligent ecosystem that empowers educators and inspires students.
+                    Smart courses, AI quizzes, real-time analytics — all in one place.
+                </p>
+                <div class="hero-actions">
+                    <a href="#" class="btn btn-primary btn-lg" id="hero-cta">
+                        Get Started Free
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <path d="M5 12h14" />
+                            <path d="m12 5 7 7-7 7" />
+                        </svg>
+                    </a>
+                    <a href="#features" class="btn btn-outline btn-lg" id="hero-learn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <circle cx="12" cy="12" r="10" />
+                            <polygon points="10 8 16 12 10 16 10 8" />
+                        </svg>
+                        Watch Demo
+                    </a>
+                </div>
+                <div class="hero-stats" role="list" aria-label="Platform statistics">
+                    <div class="stat-item" role="listitem">
+                        <div class="stat-row">
+                            <span class="stat-number" data-target="24000" aria-label="24,000 plus">0</span>
+                            <span class="stat-suffix" aria-hidden="true">K+</span>
+                        </div>
+                        <span class="stat-label">Active Students</span>
+                    </div>
+                    <div class="stat-divider" aria-hidden="true"></div>
+                    <div class="stat-item" role="listitem">
+                        <div class="stat-row">
+                            <span class="stat-number" data-target="1200" aria-label="1,200 plus">0</span>
+                            <span class="stat-suffix" aria-hidden="true">+</span>
+                        </div>
+                        <span class="stat-label">Notes Uploaded</span>
+                    </div>
+                    <div class="stat-divider" aria-hidden="true"></div>
+                    <div class="stat-item" role="listitem">
+                        <div class="stat-row">
+                            <span class="stat-number" data-target="8" aria-label="8">0</span>
+                        </div>
+                        <span class="stat-label">Departments</span>
+                    </div>
+                    <div class="stat-divider" aria-hidden="true"></div>
+                    <div class="stat-item" role="listitem">
+                        <div class="stat-row">
+                            <span class="stat-number" data-target="99" aria-label="99.9 percent">0</span>
+                            <span class="stat-suffix" aria-hidden="true">.9%</span>
+                        </div>
+                        <span class="stat-label">Uptime</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero visual / floating cards -->
+            <div class="hero-visual" aria-hidden="true">
+                <div class="hero-visual-glow"></div>
+                <div class="floating-card card-a">
+                    <div class="fc-icon">🎯</div>
+                    <div class="fc-text">
+                        <div class="fc-title">Quiz Score</div>
+                        <div class="fc-val">94 / 100</div>
+                    </div>
+                </div>
+                <div class="floating-card card-b">
+                    <div class="fc-icon">🔥</div>
+                    <div class="fc-text">
+                        <div class="fc-title">Streak</div>
+                        <div class="fc-val">21 days</div>
+                    </div>
+                </div>
+                <div class="floating-card card-c">
+                    <div class="fc-icon">🤖</div>
+                    <div class="fc-text">
+                        <div class="fc-title">AI Tutor</div>
+                        <div class="fc-val">Available 24/7</div>
+                    </div>
+                </div>
+                <div class="floating-card card-d">
+                    <div class="fc-icon">📚</div>
+                    <div class="fc-text">
+                        <div class="fc-title">Courses</div>
+                        <div class="fc-val">12 enrolled</div>
+                    </div>
+                </div>
+                <!-- Dashboard mockup preview -->
+                <div class="hero-dashboard">
+                    <div class="hd-header">
+                        <span class="m-dot red"></span><span class="m-dot yellow"></span><span
+                            class="m-dot green"></span>
+                        <span class="hd-title">Dashboard</span>
+                    </div>
+                    <div class="hd-body">
+                        <div class="hd-ring-wrap">
+                            <svg viewBox="0 0 72 72" class="hd-ring" role="img" aria-label="73% complete">
+                                <defs>
+                                    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#8b5cf6" />
+                                        <stop offset="100%" stop-color="#6366f1" />
+                                    </linearGradient>
+                                </defs>
+                                <circle cx="36" cy="36" r="28" fill="none" stroke="rgba(255,255,255,0.06)"
+                                    stroke-width="7" />
+                                <circle cx="36" cy="36" r="28" fill="none" stroke="url(#ringGrad)" stroke-width="7"
+                                    stroke-linecap="round" stroke-dasharray="175.93" stroke-dashoffset="47.5"
+                                    transform="rotate(-90 36 36)" />
+                            </svg>
+                            <div class="hd-ring-label">73%</div>
+                        </div>
+                        <div class="hd-stats">
+                            <div class="hd-stat"><span class="hd-val">12</span><span class="hd-lbl">Courses</span></div>
+                            <div class="hd-stat"><span class="hd-val">8</span><span class="hd-lbl">Done</span></div>
+                            <div class="hd-stat"><span class="hd-val">🔥21</span><span class="hd-lbl">Streak</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hd-bar-row">
+                        <div class="hd-bar-label">Progress</div>
+                        <div class="hd-bar-track">
+                            <div class="hd-bar-fill" style="width:73%"></div>
+                        </div>
+                        <span class="hd-bar-pct">73%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════ TRUSTED BY ══════════ -->
+    <section class="trusted" aria-label="Trusted institutions">
+        <div class="container">
+            <p class="trusted-label">Trusted by leading institutions worldwide</p>
+            <div class="trusted-logos" role="list">
+                <span role="listitem">MIT Online</span>
+                <span role="listitem">Stanford EDU</span>
+                <span role="listitem">Harvard X</span>
+                <span role="listitem">Oxford Open</span>
+                <span role="listitem">Coursera Pro</span>
+                <span role="listitem">edX Campus</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════ FEATURES ══════════ -->
+    <section class="features section" id="features" aria-labelledby="features-heading">
+        <div class="container">
+            <header class="section-header">
+                <div class="section-tag">Core Features</div>
+                <h2 class="section-title" id="features-heading">Everything you need to<br /><span
+                        class="gradient-text">learn smarter</span></h2>
+                <p class="section-sub">Built for students and teachers who want an intelligent, organized academic
+                    experience.</p>
+            </header>
+            <div class="features-grid" role="list">
+
+                <article class="feature-card feature-hero" role="listitem" data-delay="0">
+                    <div class="feature-visual" aria-hidden="true">
+                        <div class="ai-animation">
+                            <div class="ai-node center-node"></div>
+                            <div class="ai-node node-1"></div>
+                            <div class="ai-node node-2"></div>
+                            <div class="ai-node node-3"></div>
+                            <div class="ai-node node-4"></div>
+                            <svg class="ai-lines" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <line x1="50" y1="50" x2="50" y2="6" stroke="url(#lGrad)" stroke-width="1.5"
+                                    class="ai-svg-line" />
+                                <line x1="50" y1="50" x2="94" y2="50" stroke="url(#lGrad)" stroke-width="1.5"
+                                    class="ai-svg-line" />
+                                <line x1="50" y1="50" x2="22" y2="84" stroke="url(#lGrad)" stroke-width="1.5"
+                                    class="ai-svg-line" />
+                                <line x1="50" y1="50" x2="6" y2="22" stroke="url(#lGrad)" stroke-width="1.5"
+                                    class="ai-svg-line" />
+                                <defs>
+                                    <linearGradient id="lGrad" x1="0" y1="0" x2="1" y2="0">
+                                        <stop offset="0%" stop-color="#8b5cf6" />
+                                        <stop offset="100%" stop-color="transparent" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="feature-icon" aria-hidden="true">🤖</div>
+                    <h3>AI Quiz Generator</h3>
+                    <p>Auto-generate quizzes from any course material. Adaptive difficulty based on your performance
+                        history.</p>
+                    <span class="feature-badge">Most Popular</span>
+                </article>
+
+                <article class="feature-card" role="listitem" data-delay="80">
+                    <div class="feature-icon" aria-hidden="true">📊</div>
+                    <h3>Progress Analytics</h3>
+                    <p>Track your learning journey with real-time data visualization and personalized insights.</p>
+                </article>
+
+                <article class="feature-card" role="listitem" data-delay="160">
+                    <div class="feature-icon" aria-hidden="true">🏆</div>
+                    <h3>Gamification</h3>
+                    <p>Earn badges, maintain streaks, and compete on leaderboards to stay motivated.</p>
+                </article>
+
+                <article class="feature-card" role="listitem" data-delay="240">
+                    <div class="feature-icon" aria-hidden="true">🔔</div>
+                    <h3>Real-time Notifications</h3>
+                    <p>Instant alerts for assignments, deadlines, and discussion activity — never miss a beat.</p>
+                </article>
+
+                <article class="feature-card" role="listitem" data-delay="320">
+                    <div class="feature-icon" aria-hidden="true">💬</div>
+                    <h3>Discussion Forums</h3>
+                    <p>Collaborative learning with dedicated per-subject forums and threaded conversations.</p>
+                </article>
+
+                <article class="feature-card" role="listitem" data-delay="400">
+                    <div class="feature-icon" aria-hidden="true">🔍</div>
+                    <h3>Smart Search</h3>
+                    <p>Find anything across all your courses instantly with AI-powered semantic search.</p>
+                </article>
+
+                <article class="feature-card" role="listitem" data-delay="480">
+                    <div class="feature-icon" aria-hidden="true">🌐</div>
+                    <h3>Multi-language Support</h3>
+                    <p>AI assistance and content delivery in multiple languages for a truly global classroom.</p>
+                </article>
+
+                <article class="feature-card feature-chart-card" role="listitem" data-delay="560">
+                    <div class="feature-chart-wrap" aria-hidden="true">
+                        <div class="fchart-bars">
+                            <div class="fchart-bar" style="--fh:45%;"></div>
+                            <div class="fchart-bar" style="--fh:72%;"></div>
+                            <div class="fchart-bar" style="--fh:58%;"></div>
+                            <div class="fchart-bar" style="--fh:91%;"></div>
+                            <div class="fchart-bar" style="--fh:63%;"></div>
+                            <div class="fchart-bar" style="--fh:84%;"></div>
+                            <div class="fchart-bar" style="--fh:76%;"></div>
+                        </div>
+                    </div>
+                    <div class="feature-icon" aria-hidden="true">📈</div>
+                    <h3>Course Analytics</h3>
+                    <p>Instructors get deep insights into class performance, engagement, and learning gaps — beautifully
+                        visualized.</p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════ FOR YOU ══════════ -->
+    <section class="for-you section" id="for-you" aria-labelledby="foryou-heading">
+        <div class="container">
+            <header class="section-header">
+                <div class="section-tag">Role-Based Experience</div>
+                <h2 class="section-title" id="foryou-heading">Built <span class="gradient-text">for everyone</span></h2>
+                <p class="section-sub">Whether you're a student, instructor, or admin — NeuralClass adapts to your role.
+                </p>
+            </header>
+            <div class="roles-tabs" role="tablist" aria-label="User roles">
+                <button class="role-tab active" data-role="student" id="tab-student" role="tab" aria-selected="true"
+                    aria-controls="panel-student">🎓 Student</button>
+                <button class="role-tab" data-role="teacher" id="tab-teacher" role="tab" aria-selected="false"
+                    aria-controls="panel-teacher">👩‍🏫 Instructor</button>
+                <button class="role-tab" data-role="admin" id="tab-admin" role="tab" aria-selected="false"
+                    aria-controls="panel-admin">🛡️ Admin</button>
+            </div>
+            <div class="role-panels">
+                <div class="role-panel active" id="panel-student" role="tabpanel" aria-labelledby="tab-student">
+                    <div class="role-content">
+                        <h3>Designed for the modern student</h3>
+                        <ul class="role-list" aria-label="Student features">
+                            <li><span class="check" aria-hidden="true">✓</span> Personalized learning dashboard with
+                                progress rings</li>
+                            <li><span class="check" aria-hidden="true">✓</span> AI-generated practice quizzes on demand
+                            </li>
+                            <li><span class="check" aria-hidden="true">✓</span> Streak tracking and achievement badges
+                            </li>
+                            <li><span class="check" aria-hidden="true">✓</span> Submit assignments with version history
+                            </li>
+                            <li><span class="check" aria-hidden="true">✓</span> Peer-to-peer discussion forums per
+                                subject</li>
+                            <li><span class="check" aria-hidden="true">✓</span> Offline-capable note reader</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary" id="student-cta">Start Learning <span
+                                aria-hidden="true">→</span></a>
+                    </div>
+                    <div class="role-mockup">
+                        <div class="mockup-card">
+                            <div class="mockup-header">
+                                <span class="m-dot red" aria-hidden="true"></span>
+                                <span class="m-dot yellow" aria-hidden="true"></span>
+                                <span class="m-dot green" aria-hidden="true"></span>
+                                <span class="m-title">My Dashboard</span>
+                            </div>
+                            <div class="mockup-body">
+                                <div class="progress-ring-wrap" role="img" aria-label="Course completion 73%">
+                                    <svg viewBox="0 0 80 80" class="progress-ring">
+                                        <defs>
+                                            <linearGradient id="prGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                                <stop offset="0%" stop-color="#8b5cf6" />
+                                                <stop offset="100%" stop-color="#6366f1" />
+                                            </linearGradient>
+                                        </defs>
+                                        <circle cx="40" cy="40" r="32" fill="none" stroke="rgba(255,255,255,0.06)"
+                                            stroke-width="8" />
+                                        <circle cx="40" cy="40" r="32" fill="none" stroke="url(#prGrad)"
+                                            stroke-width="8" stroke-linecap="round" stroke-dasharray="201.06"
+                                            stroke-dashoffset="54.29" transform="rotate(-90 40 40)" />
+                                    </svg>
+                                    <div class="ring-label" aria-hidden="true">73%</div>
+                                </div>
+                                <div class="mockup-stats-col">
+                                    <div class="mstat"><span class="mstat-val">12</span><span
+                                            class="mstat-lbl">Courses</span></div>
+                                    <div class="mstat"><span class="mstat-val">8</span><span
+                                            class="mstat-lbl">Completed</span></div>
+                                    <div class="mstat"><span class="mstat-val">🔥 21</span><span class="mstat-lbl">Day
+                                            Streak</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="role-panel" id="panel-teacher" role="tabpanel" aria-labelledby="tab-teacher" hidden>
+                    <div class="role-content">
+                        <h3>Empowering educators everywhere</h3>
+                        <ul class="role-list" aria-label="Instructor features">
+                            <li><span class="check" aria-hidden="true">✓</span> Drag-and-drop course builder</li>
+                            <li><span class="check" aria-hidden="true">✓</span> AI-assisted quiz and rubric creation
+                            </li>
+                            <li><span class="check" aria-hidden="true">✓</span> Class performance analytics in real time
+                            </li>
+                            <li><span class="check" aria-hidden="true">✓</span> Bulk grading with auto-scoring</li>
+                            <li><span class="check" aria-hidden="true">✓</span> Announcement and notification broadcasts
+                            </li>
+                            <li><span class="check" aria-hidden="true">✓</span> Assignment plagiarism detection</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary" id="teacher-cta">Start Teaching <span
+                                aria-hidden="true">→</span></a>
+                    </div>
+                    <div class="role-mockup">
+                        <div class="mockup-card">
+                            <div class="mockup-header">
+                                <span class="m-dot red" aria-hidden="true"></span>
+                                <span class="m-dot yellow" aria-hidden="true"></span>
+                                <span class="m-dot green" aria-hidden="true"></span>
+                                <span class="m-title">Analytics</span>
+                            </div>
+                            <div class="mockup-body">
+                                <div class="mini-chart" role="img" aria-label="Class performance chart">
+                                    <div class="mc-bar" style="--h:60%;"></div>
+                                    <div class="mc-bar" style="--h:85%;"></div>
+                                    <div class="mc-bar" style="--h:45%;"></div>
+                                    <div class="mc-bar" style="--h:90%;"></div>
+                                    <div class="mc-bar" style="--h:70%;"></div>
+                                </div>
+                                <div class="mockup-stats-col">
+                                    <div class="mstat"><span class="mstat-val">156</span><span
+                                            class="mstat-lbl">Students</span></div>
+                                    <div class="mstat"><span class="mstat-val">94%</span><span class="mstat-lbl">Pass
+                                            Rate</span></div>
+                                    <div class="mstat"><span class="mstat-val">4.9★</span><span
+                                            class="mstat-lbl">Rating</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="role-panel" id="panel-admin" role="tabpanel" aria-labelledby="tab-admin" hidden>
+                    <div class="role-content">
+                        <h3>Full institutional control</h3>
+                        <ul class="role-list" aria-label="Admin features">
+                            <li><span class="check" aria-hidden="true">✓</span> Department and course management</li>
+                            <li><span class="check" aria-hidden="true">✓</span> User roles, permissions, and access
+                                control</li>
+                            <li><span class="check" aria-hidden="true">✓</span> Platform-wide audit logs</li>
+                            <li><span class="check" aria-hidden="true">✓</span> Custom branding and white-label options
+                            </li>
+                            <li><span class="check" aria-hidden="true">✓</span> API integrations with SIS/LMS systems
+                            </li>
+                            <li><span class="check" aria-hidden="true">✓</span> 99.9% uptime SLA with dedicated support
+                            </li>
+                        </ul>
+                        <a href="#" class="btn btn-primary" id="admin-cta">Request Demo <span
+                                aria-hidden="true">→</span></a>
+                    </div>
+                    <div class="role-mockup">
+                        <div class="mockup-card">
+                            <div class="mockup-header">
+                                <span class="m-dot red" aria-hidden="true"></span>
+                                <span class="m-dot yellow" aria-hidden="true"></span>
+                                <span class="m-dot green" aria-hidden="true"></span>
+                                <span class="m-title">Admin Panel</span>
+                            </div>
+                            <div class="mockup-body" style="display:block;padding:20px;">
+                                <div class="admin-rows">
+                                    <div class="admin-row"><span class="arow-label">Users</span><span
+                                            class="arow-val">24,381</span></div>
+                                    <div class="admin-row"><span class="arow-label">Departments</span><span
+                                            class="arow-val">8</span></div>
+                                    <div class="admin-row"><span class="arow-label">Uptime</span><span
+                                            class="arow-val arow-success">99.9%</span></div>
+                                    <div class="admin-row"><span class="arow-label">Storage</span><span
+                                            class="arow-val">1.2 TB</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════ PRICING ══════════ -->
+    <section class="pricing section" id="pricing" aria-labelledby="pricing-heading">
+        <div class="container">
+            <header class="section-header">
+                <div class="section-tag">Pricing</div>
+                <h2 class="section-title" id="pricing-heading">Simple, <span class="gradient-text">transparent</span>
+                    pricing</h2>
+                <p class="section-sub">Start free. Scale as you grow. No hidden fees, no surprises.</p>
+            </header>
+            <div class="pricing-toggle" role="group" aria-label="Billing period">
+                <span class="toggle-label" id="label-monthly">Monthly</span>
+                <label class="switch" aria-label="Toggle annual billing">
+                    <input type="checkbox" id="billing-toggle" role="switch" />
+                    <span class="slider" aria-hidden="true"></span>
+                </label>
+                <span class="toggle-label" id="label-annual">Annual <span class="save-badge">Save 30%</span></span>
+            </div>
+            <div class="pricing-grid" role="list">
+                <div class="pricing-card" id="plan-free" role="listitem">
+                    <div class="plan-name">Free</div>
+                    <div class="plan-price">
+                        <span class="price-currency">$</span>
+                        <span class="price-val">0</span>
+                        <span class="price-per">/mo</span>
+                    </div>
+                    <p class="plan-desc">Perfect for individual learners getting started.</p>
+                    <ul class="plan-features">
+                        <li class="feat-yes">3 courses access</li>
+                        <li class="feat-yes">AI quiz generator (10/month)</li>
+                        <li class="feat-yes">Basic progress tracking</li>
+                        <li class="feat-yes">Community forums</li>
+                        <li class="feat-no">Advanced analytics</li>
+                        <li class="feat-no">Priority support</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-full" id="free-plan-btn">Get Started</a>
+                </div>
+                <div class="pricing-card featured" id="plan-pro" role="listitem">
+                    <div class="plan-badge">Most Popular</div>
+                    <div class="plan-name">Pro</div>
+                    <div class="plan-price">
+                        <span class="price-currency">$</span>
+                        <span class="price-val monthly-price">19</span>
+                        <span class="price-val annual-price hidden">13</span>
+                        <span class="price-per">/mo</span>
+                    </div>
+                    <p class="plan-desc">For serious students and individual educators.</p>
+                    <ul class="plan-features">
+                        <li class="feat-yes">Unlimited courses</li>
+                        <li class="feat-yes">AI quiz generator (unlimited)</li>
+                        <li class="feat-yes">Advanced analytics dashboard</li>
+                        <li class="feat-yes">Discussion forums</li>
+                        <li class="feat-yes">Multi-language AI support</li>
+                        <li class="feat-yes">Priority email support</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary btn-full" id="pro-plan-btn">Start Free Trial</a>
+                </div>
+                <div class="pricing-card" id="plan-institute" role="listitem">
+                    <div class="plan-name">Institute</div>
+                    <div class="plan-price">
+                        <span class="price-val" style="font-size:2.2rem;">Custom</span>
+                    </div>
+                    <p class="plan-desc">For universities, colleges, and large organizations.</p>
+                    <ul class="plan-features">
+                        <li class="feat-yes">Everything in Pro</li>
+                        <li class="feat-yes">Unlimited departments</li>
+                        <li class="feat-yes">Custom branding</li>
+                        <li class="feat-yes">SIS/LMS integrations</li>
+                        <li class="feat-yes">Dedicated account manager</li>
+                        <li class="feat-yes">99.9% SLA guarantee</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-full" id="institute-plan-btn">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════ TESTIMONIALS ══════════ -->
+    <section class="testimonials section" id="about" aria-labelledby="testimonials-heading">
+        <div class="container">
+            <header class="section-header">
+                <div class="section-tag">Testimonials</div>
+                <h2 class="section-title" id="testimonials-heading">Loved by <span
+                        class="gradient-text">thousands</span></h2>
+                <p class="section-sub">See what students and educators say about NeuralClass.</p>
+            </header>
+            <div class="testimonials-grid" role="list">
+                <blockquote class="tcard" role="listitem">
+                    <div class="tcard-quote" aria-hidden="true">"</div>
+                    <div class="tcard-stars" aria-label="5 stars">★★★★★</div>
+                    <p>NeuralClass has completely transformed how I manage my courses. The AI quiz generator alone saved
+                        me hours every week. Highly recommended!</p>
+                    <footer class="tcard-author">
+                        <div class="tcard-avatar" style="background:linear-gradient(135deg,#8b5cf6,#6366f1)"
+                            aria-hidden="true">SJ</div>
+                        <div>
+                            <div class="tcard-name">Sarah Jenkins</div>
+                            <div class="tcard-role">Computer Science Student</div>
+                        </div>
+                    </footer>
+                </blockquote>
+                <blockquote class="tcard tcard-featured" role="listitem">
+                    <div class="tcard-quote" aria-hidden="true">"</div>
+                    <div class="tcard-stars" aria-label="5 stars">★★★★★</div>
+                    <p>The AI tutoring feature is a game changer. It's like having a teaching assistant available 24/7.
+                        Student engagement is up 40% since we switched.</p>
+                    <footer class="tcard-author">
+                        <div class="tcard-avatar" style="background:linear-gradient(135deg,#6366f1,#a78bfa)"
+                            aria-hidden="true">MR</div>
+                        <div>
+                            <div class="tcard-name">Prof. Michael Rodriguez</div>
+                            <div class="tcard-role">Associate Professor, MIT</div>
+                        </div>
+                    </footer>
+                </blockquote>
+                <blockquote class="tcard" role="listitem">
+                    <div class="tcard-quote" aria-hidden="true">"</div>
+                    <div class="tcard-stars" aria-label="5 stars">★★★★★</div>
+                    <p>The analytics dashboard gives me real-time visibility into every student's progress. I can
+                        identify struggling learners before they fall behind.</p>
+                    <footer class="tcard-author">
+                        <div class="tcard-avatar" style="background:linear-gradient(135deg,#a78bfa,#8b5cf6)"
+                            aria-hidden="true">AL</div>
+                        <div>
+                            <div class="tcard-name">Dr. Aisha Larson</div>
+                            <div class="tcard-role">Department Head, Stanford</div>
+                        </div>
+                    </footer>
+                </blockquote>
+                <blockquote class="tcard" role="listitem">
+                    <div class="tcard-quote" aria-hidden="true">"</div>
+                    <div class="tcard-stars" aria-label="5 stars">★★★★★</div>
+                    <p>I went from two failing subjects to top of my class in one semester. The streak system and
+                        gamification made studying genuinely fun.</p>
+                    <footer class="tcard-author">
+                        <div class="tcard-avatar" style="background:linear-gradient(135deg,#4f46e5,#8b5cf6)"
+                            aria-hidden="true">TK</div>
+                        <div>
+                            <div class="tcard-name">Tariq Khan</div>
+                            <div class="tcard-role">Engineering Student</div>
+                        </div>
+                    </footer>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════ CTA ══════════ -->
+    <section class="cta-section section" aria-labelledby="cta-heading">
+        <div class="container">
+            <div class="cta-box">
+                <div class="cta-glow" aria-hidden="true"></div>
+                <div class="section-tag">Ready to begin?</div>
+                <h2 class="cta-title" id="cta-heading">The Future of Learning<br /><span class="gradient-text">Starts
+                        Today</span></h2>
+                <p class="cta-sub">Join thousands of learners already experiencing the future of education. No credit
+                    card required.</p>
+                <div class="cta-actions">
+                    <a href="#" class="btn btn-primary btn-lg" id="cta-main">Get Started Now</a>
+                    <a href="#pricing" class="btn btn-ghost btn-lg" id="cta-pricing">View Pricing</a>
+                    <a href="#features" class="btn btn-ghost btn-lg" id="cta-features">Explore Features</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════ FOOTER ══════════ -->
+    <footer class="footer" role="contentinfo">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="#hero" class="logo" aria-label="NeuralClass home">
+                    <svg class="logo-hex" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"
+                        aria-hidden="true">
+                        <polygon points="20,2 37,11 37,29 20,38 3,29 3,11" fill="url(#hexGrad2)" opacity="0.9" />
+                        <defs>
+                            <linearGradient id="hexGrad2" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#8b5cf6" />
+                                <stop offset="100%" stop-color="#6366f1" />
+                            </linearGradient>
+                        </defs>
+                        <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" fill="white"
+                            font-size="16" font-weight="bold" font-family="Outfit">N</text>
+                    </svg>
+                    <span class="logo-text">Neural<strong>Class</strong></span>
+                </a>
+                <p>Intelligent learning for the modern era. Empowering students and educators with AI-powered tools.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Follow us on X (Twitter)" id="social-twitter" class="social-btn">𝕏</a>
+                    <a href="#" aria-label="Connect on LinkedIn" id="social-linkedin" class="social-btn">in</a>
+                    <a href="#" aria-label="View on GitHub" id="social-github" class="social-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24"
+                            fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>Product</h4>
+                    <a href="#features">Features</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#">Changelog</a>
+                    <a href="#">Roadmap</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Press</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>© 2025 NeuralClass Inc. All rights reserved.</p>
+                <p>Made with ❤️ for learners worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
